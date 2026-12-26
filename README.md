@@ -7,6 +7,8 @@
 
 I'm Mohak. I like taking something opaque and opening it up until you can see why it does what it does. Each letter up there is a window into one of these.
 
+**[mohak.codes](https://mohak.codes)** · [LinkedIn](https://www.linkedin.com/in/mohakmandwani/)
+
 <br>
 
 <a href="https://github.com/17mohak/synapse"><img src="assets/m.svg" width="150" align="left" alt="The letter M, filled with GPT-2's predictions racing through its layers"></a>
