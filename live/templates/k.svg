@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 360" role="img" aria-label="The letter K"><title>The letter K</title><style>@media (prefers-reduced-motion:no-preference){
+.dr{stroke-dasharray:1.01;animation:dr 1.6s cubic-bezier(.3,0,.1,1) both}
+.sl{animation:sl 1.6s cubic-bezier(.3,0,.1,1) both}
+.hl{transform-box:fill-box;transform-origin:0 0;animation:hl .45s cubic-bezier(.3,0,.1,1) both}
+.wv{animation:wv 2.6s ease-in-out infinite alternate}
+.lit{animation:lit 2.8s ease-in-out infinite}
+.sp{stroke-dasharray:.05 1.2;stroke-dashoffset:.06;animation:sp 7s linear infinite}}
+@media (prefers-reduced-motion:reduce){.sp{display:none}}
+@keyframes dr{from{stroke-dashoffset:1.01}to{stroke-dashoffset:0}}
+@keyframes sl{from{transform:translateX(var(--d))}}
+@keyframes hl{from{transform:scaleX(0)}}
+@keyframes wv{from{transform:scaleY(.7)}to{transform:scaleY(1)}}
+@keyframes lit{0%,55%,100%{opacity:1}78%{opacity:.35}}
+@keyframes sp{from{stroke-dashoffset:.06}40%,to{stroke-dashoffset:-1.05}}</style><clipPath id="cK"><path clip-rule="evenodd" d="M0 0H88V128L134 0H230L164 172L232 360H134L88 232V360H0Z"/></clipPath><g transform="translate(0)"><g clip-path="url(#cK)"><rect width="232" height="360" fill="#5cb8ff"/><defs><path id="gA" d="M13.2 20.3 12.3 17.2H6.8L5.9 20.3H2.9L7.6 4.3H11.8L16.5 20.3ZM9.6 7.3 7.5 14.7H11.7Z"/><path id="gC" d="M15.1 19.7Q14 20.1 13 20.3Q12 20.5 11 20.5Q9.2 20.5 7.9 20Q6.6 19.5 5.7 18.5Q4.8 17.5 4.3 16Q3.8 14.5 3.8 12.6Q3.8 10.6 4.3 9Q4.9 7.4 5.8 6.3Q6.8 5.3 8.1 4.7Q9.5 4.1 11.2 4.1Q11.7 4.1 12.2 4.2Q12.7 4.2 13.2 4.2Q13.6 4.3 14.1 4.4Q14.6 4.5 15.1 4.7V7.7Q14 7.2 13.1 7Q12.2 6.8 11.4 6.8Q10.3 6.8 9.5 7.2Q8.7 7.6 8.1 8.3Q7.6 9.1 7.4 10.1Q7.1 11.1 7.1 12.3Q7.1 13.6 7.4 14.6Q7.6 15.7 8.1 16.4Q8.7 17.1 9.5 17.4Q10.3 17.8 11.4 17.8Q11.8 17.8 12.3 17.7Q12.8 17.7 13.3 17.5Q13.7 17.4 14.2 17.2Q14.7 17.1 15.1 16.9Z"/><path id="gG" d="M9.8 13.5V11.1H15.4V19.6Q14.4 20.1 13.2 20.3Q12 20.6 10.6 20.6Q8.9 20.6 7.6 20.1Q6.2 19.6 5.3 18.5Q4.4 17.5 3.9 16Q3.4 14.5 3.4 12.5Q3.4 10.6 3.9 9Q4.4 7.4 5.4 6.3Q6.4 5.2 7.9 4.7Q9.3 4.1 11.2 4.1Q12.3 4.1 13.3 4.3Q14.4 4.5 15.4 4.8V7.7Q14.5 7.3 13.4 7Q12.3 6.8 11.2 6.8Q10.1 6.8 9.2 7.2Q8.4 7.5 7.8 8.3Q7.2 9 6.9 10Q6.6 11.1 6.6 12.4Q6.6 13.7 6.8 14.7Q7.1 15.7 7.6 16.4Q8.1 17.1 8.9 17.5Q9.7 17.9 10.9 17.9Q11.2 17.9 11.4 17.9Q11.6 17.9 11.8 17.8Q12 17.8 12.1 17.7Q12.3 17.7 12.5 17.6V13.5Z"/><path id="gT" d="M11.2 6.8V20.3H8.2V6.8H3.8V4.3H15.6V6.8Z"/></defs>@@K@@</g></g></svg>

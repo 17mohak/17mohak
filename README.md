@@ -1,4 +1,7 @@
-<img src="assets/mohak.svg" width="100%" alt="MOHAK in huge letters, each filled with moving material from one project: GPT-2 predictions, football valuation gaps, an insurance policy with its exclusions highlighted, a song's waveform, and a gene with a deletion marked in red.">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/17mohak/17mohak/live/xray.svg">
+  <img src="https://raw.githubusercontent.com/17mohak/17mohak/live/mohak.svg" width="100%" alt="MOHAK in huge letters, each filled with real material from one project: GPT-2 predictions, football valuation gaps, an insurance policy with its exclusions highlighted, the waveform of White Ferrari, and a gene that visitors have mutated.">
+</picture>
 
 # I build things that show their working
 
@@ -39,18 +42,18 @@ I'm Mohak. I like taking something opaque and opening it up until you can see wh
 <br clear="left">
 <br>
 
-<a href="https://github.com/17mohak/strata"><img src="assets/a.svg" width="150" align="left" alt="The letter A, filled with layers of a moving waveform"></a>
+<a href="https://github.com/17mohak/strata"><img src="assets/a.svg" width="150" align="left" alt="The letter A, filled with the waveform of White Ferrari by Frank Ocean"></a>
 
 ### [Strata](https://github.com/17mohak/strata)
 
-**An X-ray for songs.** Upload a track and see its sections, key, chords and emotional arc, plus where the drop lands. Then it boils the song down to 73 numbers and finds its closest relatives.
+**An X-ray for songs.** Upload a track and see its sections, key, chords and emotional arc, plus where the drop lands. Then it boils the song down to 73 numbers and finds its closest relatives. The one in the A is White Ferrari.
 
 <sub>Python, librosa, music21, FAISS, Next.js</sub>
 
 <br clear="left">
 <br>
 
-<a href="https://github.com/17mohak/biosync"><img src="assets/k.svg" width="150" align="left" alt="The letter K, filled with DNA bases, three of them lit in red"></a>
+<a href="https://github.com/17mohak/biosync"><img src="https://raw.githubusercontent.com/17mohak/17mohak/live/letter-k.svg" width="150" align="left" alt="The letter K, filled with DNA bases, three of them lit in red"></a>
 
 ### [BioSync](https://github.com/17mohak/biosync)
 
@@ -61,25 +64,35 @@ I'm Mohak. I like taking something opaque and opening it up until you can see wh
 <br clear="left">
 <br>
 
-### Can you read GPT-2's mind?
+### What's he worth?
 
-There's a new sentence every day. Pick the word you think GPT-2 rates highest, not the word that's right. Your click opens a GitHub issue that's already filled in. Submit it and the answer turns up there.
+One footballer a week, four price tags, one real. Your click opens a GitHub issue that's already filled in. Submit it and you'll find out what the market said, and what FairValue thought.
 
-<img src="https://raw.githubusercontent.com/17mohak/17mohak/live/round.svg" width="100%" alt="Today's unfinished sentence. The text version is linked below.">
+<img src="https://raw.githubusercontent.com/17mohak/17mohak/live/player.svg" width="100%" alt="This week's player. The text version is linked below.">
 
-<a href="https://github.com/17mohak/17mohak/issues/new?title=gpt2%3A+A&body=Submit+this+and+the+answer+will+show+up+below+shortly."><img src="https://raw.githubusercontent.com/17mohak/17mohak/live/a.svg" width="415" alt="Guess option A"></a> <a href="https://github.com/17mohak/17mohak/issues/new?title=gpt2%3A+B&body=Submit+this+and+the+answer+will+show+up+below+shortly."><img src="https://raw.githubusercontent.com/17mohak/17mohak/live/b.svg" width="415" alt="Guess option B"></a> <a href="https://github.com/17mohak/17mohak/issues/new?title=gpt2%3A+C&body=Submit+this+and+the+answer+will+show+up+below+shortly."><img src="https://raw.githubusercontent.com/17mohak/17mohak/live/c.svg" width="415" alt="Guess option C"></a> <a href="https://github.com/17mohak/17mohak/issues/new?title=gpt2%3A+D&body=Submit+this+and+the+answer+will+show+up+below+shortly."><img src="https://raw.githubusercontent.com/17mohak/17mohak/live/d.svg" width="415" alt="Guess option D"></a>
+<a href="https://github.com/17mohak/17mohak/issues/new?title=price%3A+A&body=Submit+this+and+the+answer+will+show+up+below+shortly."><img src="https://raw.githubusercontent.com/17mohak/17mohak/live/price-a.svg" width="415" alt="Price tag A"></a> <a href="https://github.com/17mohak/17mohak/issues/new?title=price%3A+B&body=Submit+this+and+the+answer+will+show+up+below+shortly."><img src="https://raw.githubusercontent.com/17mohak/17mohak/live/price-b.svg" width="415" alt="Price tag B"></a> <a href="https://github.com/17mohak/17mohak/issues/new?title=price%3A+C&body=Submit+this+and+the+answer+will+show+up+below+shortly."><img src="https://raw.githubusercontent.com/17mohak/17mohak/live/price-c.svg" width="415" alt="Price tag C"></a> <a href="https://github.com/17mohak/17mohak/issues/new?title=price%3A+D&body=Submit+this+and+the+answer+will+show+up+below+shortly."><img src="https://raw.githubusercontent.com/17mohak/17mohak/live/price-d.svg" width="415" alt="Price tag D"></a>
 
-<img src="https://raw.githubusercontent.com/17mohak/17mohak/live/answer.svg" width="415" alt="The last sentence, with GPT-2's odds for each word"> <img src="https://raw.githubusercontent.com/17mohak/17mohak/live/players.svg" width="415" alt="The visitors who have read GPT-2's mind most often">
-
-<sub>Can't see the pictures? <a href="https://github.com/17mohak/17mohak/blob/live/round.md">Play the text version</a>.</sub>
+<img src="https://raw.githubusercontent.com/17mohak/17mohak/live/answer.svg" width="415" alt="The last player, priced by the market and by FairValue"> <img src="https://raw.githubusercontent.com/17mohak/17mohak/live/scouts.svg" width="415" alt="The visitors with the best eye for a price">
 
 <br>
 
-### My year, as rock
+### Mutate my name
 
-<img src="https://raw.githubusercontent.com/17mohak/17mohak/live/year.svg" width="100%" alt="A cross-section of rock layers built from the last year of GitHub contributions">
+You get to change one base of the DNA in my K, for good. Pick a letter. Where it lands is random, and the reply tells you what it would do to the protein.
 
-Each layer is a week, with the oldest at the bottom. Each speck is one contribution, and the dark seams are quiet weeks. The fossils are the letters from the top, buried in the week I created that repo.
+<img src="https://raw.githubusercontent.com/17mohak/17mohak/live/mutations.svg" width="100%" alt="How many bases visitors have changed so far, and the latest one">
+
+<a href="https://github.com/17mohak/17mohak/issues/new?title=dna%3A+A&body=Submit+this+and+the+answer+will+show+up+below+shortly."><img src="https://raw.githubusercontent.com/17mohak/17mohak/live/base-a.svg" width="24%" alt="Swap in A"></a> <a href="https://github.com/17mohak/17mohak/issues/new?title=dna%3A+C&body=Submit+this+and+the+answer+will+show+up+below+shortly."><img src="https://raw.githubusercontent.com/17mohak/17mohak/live/base-c.svg" width="24%" alt="Swap in C"></a> <a href="https://github.com/17mohak/17mohak/issues/new?title=dna%3A+G&body=Submit+this+and+the+answer+will+show+up+below+shortly."><img src="https://raw.githubusercontent.com/17mohak/17mohak/live/base-g.svg" width="24%" alt="Swap in G"></a> <a href="https://github.com/17mohak/17mohak/issues/new?title=dna%3A+T&body=Submit+this+and+the+answer+will+show+up+below+shortly."><img src="https://raw.githubusercontent.com/17mohak/17mohak/live/base-t.svg" width="24%" alt="Swap in T"></a>
+
+<sub>Can't see the pictures? <a href="https://github.com/17mohak/17mohak/blob/live/play.md">Play both as text</a>.</sub>
+
+<br>
+
+### What I've been playing
+
+<img src="https://raw.githubusercontent.com/17mohak/17mohak/live/record.svg" width="100%" alt="The last year of GitHub contributions as a white vinyl record, with five projects as the tracklist">
+
+Every groove is a week, oldest at the rim, and darker green means busier. The needle's on this week. The tracks are the projects up top, in the order I started them.
 
 <br>
 
@@ -96,9 +109,9 @@ Each layer is a week, with the oldest at the bottom. Each speck is one contribut
 - **M**: real GPT-2 small predictions for six prompts, one per ridge. Amber is the token that wins at the last layer.
 - **O**: 14 European leagues. The longer the lane, the further the market sits above the model for non-UEFA players.
 - **H**: the sample policy that ships with The Fine Print. The insurer is invented.
-- **A**: the only one that's made up. It's a drawing of a song, not a recording.
-- **K**: part of the human CFTR gene, from NCBI record NM_000492.4, with `ATG TAG CAT GCT AAA` written over it. The O is pyrrolysine, an amino acid only some microbes use.
+- **A**: the loudness of White Ferrari by Frank Ocean, all four minutes, read left to right and top to bottom.
+- **K**: part of the human CFTR gene, from NCBI record NM_000492.4, with `ATG TAG CAT GCT AAA` written over it. The O is pyrrolysine, an amino acid only some microbes use. White squares are bases that visitors changed.
 
-The letters are plain SVG drawn by [`build.py`](build.py). The game and the rock are redrawn by [a GitHub Action](.github/workflows/live.yml).
+The letters are plain SVG, drawn by [`build.py`](build.py). The games and the record are redrawn by [a GitHub Action](.github/workflows/live.yml).
 
 </details>

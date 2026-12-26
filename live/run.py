@@ -1,7 +1,7 @@
 """Runs in GitHub Actions. Updates the `live` branch, which holds the pictures the profile README points at.
 Keeping them off the default branch means the game never adds to the contribution graph it sits next to."""
 import datetime as dt, json, os, pathlib, random, subprocess, sys, tempfile, time, urllib.request
-import game, strata
+import game, record
 
 REPO, EVENT = os.environ["GITHUB_REPOSITORY"], os.environ["GITHUB_EVENT_NAME"]
 API, GRAPHQL = os.environ["GITHUB_API_URL"], os.environ["GITHUB_GRAPHQL_URL"]
@@ -29,10 +29,12 @@ def update(change, extra):
                 state = json.loads((tree / "state.json").read_text(encoding="utf8"))
             else:
                 git("worktree", "add", "--detach", str(tree)); git("checkout", "--orphan", f"seed{os.getpid()}", cwd=tree); git("rm", "-rfq", ".", cwd=tree)
-                state = game.new_state(today)
+                state = {}
             try:
-                result = change(state)
-                for name, text in {**game.render(state), **extra}.items(): (tree / name).write_text(text, encoding="utf8", newline="\n")
+                state = game.upgrade(state, today); result = change(state); files = {**game.render(state), **extra}
+                for old in tree.iterdir():   # clear out pictures nothing draws any more; the record is only redrawn daily
+                    if old.name not in {*files, ".git", "record.svg"}: old.unlink()
+                for name, text in files.items(): (tree / name).write_text(text, encoding="utf8", newline="\n")
                 git("add", "-A", cwd=tree)
                 if git("diff", "--cached", "--quiet", cwd=tree, check=False).returncode == 0: return result
                 git(*who, "commit", "-qm", "Update the live pictures", cwd=tree)
@@ -45,12 +47,12 @@ def update(change, extra):
 if EVENT == "issues":
     issue = json.loads(pathlib.Path(os.environ["GITHUB_EVENT_PATH"]).read_text(encoding="utf8"))["issue"]
     def change(state):
-        reply = game.play(state, issue["user"]["login"], issue["title"])   # judge against the sentence they saw,
-        game.advance(state, today)                                          # then catch up if the daily run is late
+        reply = game.play(state, issue["user"]["login"], issue["title"], issue["number"])   # judge against the player they saw,
+        game.advance(state, today)   # then catch up if the daily run is late
         return reply
     reply = update(change, {})
     here = f"{API}/repos/{REPO}/issues/{issue['number']}"
     call("POST", f"{here}/comments", {"body": reply}); call("PATCH", here, {"state": "closed", "state_reason": "completed"})
 else:
-    user = call("POST", GRAPHQL, {"query": strata.QUERY, "variables": {"login": REPO.split("/")[0]}})["data"]["user"]
-    update(lambda state: game.advance(state, today), {"year.svg": strata.draw(user)})
+    user = call("POST", GRAPHQL, {"query": record.QUERY, "variables": {"login": REPO.split("/")[0]}})["data"]["user"]
+    update(lambda state: game.advance(state, today), {"record.svg": record.draw(user)})

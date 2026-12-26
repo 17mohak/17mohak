@@ -12,7 +12,7 @@ permissions:
 
 jobs:
   live:
-    if: github.repository == '17mohak/17mohak' && (github.event_name != 'issues' || startsWith(github.event.issue.title, 'gpt2:'))
+    if: github.repository == '17mohak/17mohak' && (github.event_name != 'issues' || startsWith(github.event.issue.title, 'price:') || startsWith(github.event.issue.title, 'dna:'))
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:

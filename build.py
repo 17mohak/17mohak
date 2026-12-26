@@ -1,11 +1,11 @@
 """Draws the README artwork. Each letter of MOHAK is filled with real material from one project.
 Run: python build.py   (needs fonttools, plus Georgia and Consolas installed)"""
-import json, math, random, pathlib
+import json, math, pathlib
 from fontTools.ttLib import TTFont
 from fontTools.pens.svgPathPen import SVGPathPen
 from fontTools.pens.transformPen import TransformPen
 
-OUT = pathlib.Path(__file__).parent / "assets"
+OUT = pathlib.Path(__file__).parent / "assets"; LIVE = OUT.parent / "live"
 DATA = json.loads((pathlib.Path(__file__).parent / "data.json").read_text(encoding="utf8"))
 H = 360
 f = lambda v: f"{v:.1f}".rstrip("0").rstrip(".") if "." in f"{v:.1f}" else f"{v:.1f}"
@@ -86,40 +86,46 @@ def art_H(w):
     return f'<defs>{defs}</defs>{"".join(hl)}<g fill="#1d1a05">{"".join(o)}</g>'
 
 def art_A(w):
-    """A song in strata: one layer per section, louder where it should be."""
-    rnd = random.Random(7); bands = [(46,.45),(58,.7),(80,1),(62,.65),(114,1)]
-    tones = ["#ff7a4f","#f0402a","#ff5533","#d92f22","#ff6a3d"]; y = 0; o = []
-    for b, ((h, amp), tone) in enumerate(zip(bands, tones)):
-        o.append(f'<rect y="{y}" width="{w}" height="{h+1}" fill="{tone}"/>'); mid = y + h / 2; groups = {}
-        for i in range(int(w / 8) + 1):
-            e = .3 + .7 * abs(math.sin(i * .33 + b * 1.7) * math.cos(i * .11 + b)); hh = h * .46 * amp * e * rnd.uniform(.6, 1)
-            groups.setdefault(i % 7, []).append(f"M{i*8+3} {f(mid-hh)}V{f(mid+hh)}")
-        for g, ds in groups.items():
-            o.append(f'<path class="wv" style="transform-origin:0 {f(mid)}px;animation-delay:{-(g*.37+b*.5):.2f}s" d="{"".join(ds)}" stroke="#fff0e6" stroke-width="4.4" stroke-linecap="round"/>')
-        y += h
+    """White Ferrari by Frank Ocean, start to finish. Read it like a page: left to right, top to bottom.
+    Bars only go where the A has ink, so the whole song is visible. Only its loudness is stored, never the audio."""
+    rows, pitch = 9, 4.4; rh = H / rows; slots = []
+    for r in range(rows):
+        t, b = r * rh + 3, (r + 1) * rh - 3; x = pitch / 2
+        while x < w:
+            ink = all(76 * (1 - y / 360) + 3 < x < 178 + 76 * y / 360 - 3                      # inside the outline
+                      and not (104 < y < 220 and abs(x - 127) < 19 * (y - 104) / 116 + 3)      # clear of the hole
+                      and not (y > 300 and 100 - (y - 300) / 6 - 3 < x < 154 + (y - 300) / 6 + 3) for y in (t, (t + b) / 2, b))
+            if ink: slots.append((r, x))
+            x += pitch
+    song = DATA["song"]; n = len(slots); per = len(song) / n; peak = 0; levels = []
+    for i in range(n):
+        part = song[int(i * per):max(int((i + 1) * per), int(i * per) + 1)]; levels.append(math.sqrt(sum(v * v for v in part) / len(part)))
+    peak = max(levels); tones = ["#ff7a4f", "#f0402a", "#ff5533", "#d92f22", "#ff6a3d"]
+    o = [f'<rect y="{f(r*rh)}" width="{w}" height="{f(rh+1)}" fill="{tones[r % 5]}"/>' for r in range(rows)]; groups = {}
+    for i, ((r, x), v) in enumerate(zip(slots, levels)):
+        mid = (r + .5) * rh; h = max(.8, v / peak * (rh / 2 - 3)); groups.setdefault((r, i % 5), []).append(f"M{f(x)} {f(mid-h)}V{f(mid+h)}")
+    for (r, g), ds in groups.items():
+        o.append(f'<path class="wv" style="transform-origin:0 {f((r+.5)*rh)}px;animation-delay:{-(g*.52+r*.4):.2f}s" d="{"".join(ds)}" stroke="#fff" stroke-width="2.7" stroke-linecap="round"/>')
     return "".join(o)
 
-# MOHAK spelled in amino acids. O is pyrrolysine, whose codon most life reads as "stop".
-NAME = [("ATG", "#5a2be2", "#fff"), ("TAG", "#0a7d55", "#fff"), ("CAT", "#ffd21f", "#1d1a05"), ("GCT", "#ff5533", "#1d1a05"), ("AAA", "#06224d", "#fff")]
+def gene():
+    """Save what live/dna.py needs to redraw the K as visitors change it: the sequence, and which cells can be seen."""
+    cw, ch = 19.4, 24; cols = math.ceil(SHAPES["K"][0] / cw); hit, off = DATA["cftr_del"], DATA["cftr_off"]
+    poly = [(0,0),(88,0),(88,128),(134,0),(230,0),(164,172),(232,360),(134,360),(88,232),(88,360),(0,360)]
+    def inside(x, y):
+        c = False
+        for (x1, y1), (x2, y2) in zip(poly, poly[1:] + poly[:1]):
+            if (y1 > y) != (y2 > y) and x < (x2 - x1) * (y - y1) / (y2 - y1) + x1: c = not c
+        return c
+    cells = [off + r * cols + c for r in range(H // ch) for c in range(cols)
+             if all(inside(c * cw + dx, r * ch + dy) for dx in (3, cw - 3) for dy in (4, ch - 4))
+             and not (9 <= r < 14 and 1 <= c < 4) and not hit <= off + r * cols + c < hit + 3]
+    (LIVE / "gene.json").write_text(json.dumps(dict(seq=DATA["cftr"], deletion=hit, offset=off, cols=cols, rows=H // ch, cw=cw, ch=ch, cells=cells)), encoding="utf8", newline="\n")
 
 def art_K(w):
-    """CFTR (NM_000492.4). Red: the three bases lost in the commonest cystic fibrosis mutation.
-    The five coloured codons below them are not CFTR. They are written over it, and spell MOHAK."""
-    cw, ch, size = 19.4, 24, 25; cols = math.ceil(w / cw); seq = DATA["cftr"]; hit = DATA["cftr_del"]; o = []; lit = []
-    tint = {"A": "#06336b", "C": "#0b4fa8", "G": "#06336b", "T": "#0b4fa8"}; rows = H // ch; off = DATA["cftr_off"]
-    for r in range(rows):
-        for c in range(cols):
-            n = off + r * cols + c
-            if n >= len(seq): continue
-            x, y, b = c * cw, r * ch, seq[n]
-            if 9 <= r < 14 and 1 <= c < 4:
-                codon, bg, fg = NAME[r - 9]; b = codon[c - 1]
-                o.append(f'<rect x="{f(x)}" y="{y}" width="{cw+.3:.1f}" height="{ch}" fill="{bg}"/><use href="#g{b}" x="{f(x)}" y="{y}" fill="{fg}"/>')
-            elif hit <= n < hit + 3:
-                lit.append(f'<rect x="{f(x)}" y="{y}" width="{cw+.3:.1f}" height="{ch}" fill="#ff2e63"/><use href="#g{b}" x="{f(x)}" y="{y}" fill="#fff"/>')
-            else: o.append(f'<use href="#g{b}" x="{f(x)}" y="{y}" fill="{tint[b]}"/>')
-    defs = "".join(f'<path id="g{b}" d="{MONO.path(b, (cw-MONO.width(b,size))/2, 20.3, size)}"/>' for b in "ACGT")
-    return f'<defs>{defs}</defs>{"".join(o)}<g class="lit">{"".join(lit)}</g>'
+    """CFTR (NM_000492.4). The bases themselves are filled in by live/dna.py."""
+    cw, size = 19.4, 25
+    return "<defs>" + "".join(f'<path id="g{b}" d="{MONO.path(b, (cw-MONO.width(b,size))/2, 20.3, size)}"/>' for b in "ACGT") + "</defs>@@K@@"
 
 ART = {"M": art_M, "O": art_O, "H": art_H, "A": art_A, "K": art_K}
 CSS = """@media (prefers-reduced-motion:no-preference){
@@ -133,7 +139,7 @@ CSS = """@media (prefers-reduced-motion:no-preference){
 @keyframes dr{from{stroke-dashoffset:1.01}to{stroke-dashoffset:0}}
 @keyframes sl{from{transform:translateX(var(--d))}}
 @keyframes hl{from{transform:scaleX(0)}}
-@keyframes wv{from{transform:scaleY(.45)}to{transform:scaleY(1)}}
+@keyframes wv{from{transform:scaleY(.7)}to{transform:scaleY(1)}}
 @keyframes lit{0%,55%,100%{opacity:1}78%{opacity:.35}}
 @keyframes sp{from{stroke-dashoffset:.06}40%,to{stroke-dashoffset:-1.05}}"""
 
@@ -142,11 +148,32 @@ def letter(ch, x=0):
     return (f'<clipPath id="c{ch}"><path clip-rule="evenodd" d="{d}"/></clipPath><g transform="translate({x})"><g clip-path="url(#c{ch})">'
             f'<rect width="{w}" height="{H}" fill="{BASE[ch]}"/>{ART[ch](w)}</g></g>')
 
-def svg(w, body, title):
-    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {H}" role="img" aria-label="{title}"><title>{title}</title><style>{CSS}</style>{body}</svg>\n'
+def svg(w, body, title, h=H):
+    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" role="img" aria-label="{title}"><title>{title}</title><style>{CSS}</style>{body}</svg>\n'
 
-OUT.mkdir(exist_ok=True); x, body = 0, ""
+# ---------- the X-ray, shown in light mode ----------
+XRAY = {"M": {"#ffb52e": "#f4fcff", "#c9b3ff": "#6fb4de"}, "O": {"#086a48": "#bfe6ff0d", "#0a7d55": "#0d2c42", "#d8ffe9": "#9fd6f5"},
+        "H": {"#ff5fa8": "#d9f2ff55", "#1d1a05": "#a9d8f5"}, "K": {},
+        "A": {"#ff7a4f": "#bfe6ff10", "#f0402a": "#bfe6ff26", "#ff5533": "#bfe6ff10", "#d92f22": "#bfe6ff33", "#ff6a3d": "#bfe6ff10", "#fff": "#e9f8ff"}}
+
+def film():
+    """The same letters on X-ray film: bright edges, see-through bodies, and the data showing like bone."""
+    s = .955; body = ('<defs><radialGradient id="film" cx=".5" cy=".5" r=".75"><stop stop-color="#0d2a40"/><stop offset="1" stop-color="#020a12"/></radialGradient>'
+                      '<filter id="soft" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="9"/></filter></defs>'
+                      f'<rect width="{TOTAL}" height="420" rx="14" fill="url(#film)"/>')
+    x = (TOTAL - TOTAL * s) / 2
+    for ch in "MOHAK":
+        w, d = SHAPES[ch]; art = ART[ch](w)
+        for a, b in XRAY[ch].items(): art = art.replace(f'"{a}"', f'"{b}"')
+        body += (f'<clipPath id="c{ch}"><path clip-rule="evenodd" d="{d}"/></clipPath><g transform="translate({f(x)} 38) scale({s})"><g clip-path="url(#c{ch})">'
+                 f'<path d="{d}" fill="#7cc4f0" fill-opacity=".13" fill-rule="evenodd"/>{art}<path d="{d}" fill="none" stroke="#8fd4ff" stroke-width="26" opacity=".55" filter="url(#soft)"/></g>'
+                 f'<path d="{d}" fill="none" stroke="#e9f8ff" stroke-width="3" stroke-linejoin="round"/></g>')
+        x += (w + 9) * s
+    return svg(TOTAL, body, "Mohak, X-rayed", 420)
+
+OUT.mkdir(exist_ok=True); (LIVE / "templates").mkdir(exist_ok=True); gene(); TOTAL = sum(SHAPES[c][0] + 9 for c in "MOHAK") - 9
+save = lambda path, text: path.write_text(text, encoding="utf8", newline="\n")
+x, body = 0, ""
 for ch in "MOHAK": body += letter(ch, x); x += SHAPES[ch][0] + 9
-(OUT / "mohak.svg").write_text(svg(x - 9, body, "Mohak"), encoding="utf8")
-for ch in "MOHAK": (OUT / f"{ch.lower()}.svg").write_text(svg(280, letter(ch), f"The letter {ch}"), encoding="utf8")
-for p in sorted(OUT.glob("*.svg")): print(p.name, p.stat().st_size // 1024, "KB")
+save(LIVE / "templates/mohak.svg", svg(TOTAL, body, "Mohak")); save(LIVE / "templates/xray.svg", film()); save(LIVE / "templates/k.svg", svg(280, letter("K"), "The letter K"))
+for ch in "MOHA": save(OUT / f"{ch.lower()}.svg", svg(280, letter(ch), f"The letter {ch}"))

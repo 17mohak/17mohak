@@ -1,0 +1,562 @@
+[
+ {
+  "name": "Erling Haaland",
+  "age": 25,
+  "role": "centre-forward",
+  "club": "Manchester City",
+  "value": 200.0,
+  "model": 158.8,
+  "tags": [
+   70,
+   100,
+   140,
+   200.0
+  ]
+ },
+ {
+  "name": "Luka Modrić",
+  "age": 40,
+  "role": "central midfield",
+  "club": "AC Milan",
+  "value": 3.5,
+  "model": 3.1,
+  "tags": [
+   3.5,
+   5.0,
+   7,
+   10
+  ]
+ },
+ {
+  "name": "Harry Kane",
+  "age": 32,
+  "role": "centre-forward",
+  "club": "Bayern Munich",
+  "value": 60.0,
+  "model": 20.7,
+  "tags": [
+   60.0,
+   85,
+   120,
+   170
+  ]
+ },
+ {
+  "name": "Lamine Yamal",
+  "age": 18,
+  "role": "right winger",
+  "club": "FC Barcelona",
+  "value": 200.0,
+  "model": 129.9,
+  "tags": [
+   70,
+   100,
+   140,
+   200.0
+  ]
+ },
+ {
+  "name": "Mohamed Salah",
+  "age": 33,
+  "role": "right winger",
+  "club": "Liverpool FC",
+  "value": 22.0,
+  "model": 15.3,
+  "tags": [
+   22.0,
+   30,
+   40,
+   55
+  ]
+ },
+ {
+  "name": "Arda Güler",
+  "age": 21,
+  "role": "attacking midfield",
+  "club": "Real Madrid",
+  "value": 90.0,
+  "model": 88.1,
+  "tags": [
+   65,
+   90.0,
+   130,
+   180
+  ]
+ },
+ {
+  "name": "Virgil van Dijk",
+  "age": 34,
+  "role": "centre-back",
+  "club": "Liverpool FC",
+  "value": 15.0,
+  "model": 3.7,
+  "tags": [
+   8,
+   11,
+   15.0,
+   20
+  ]
+ },
+ {
+  "name": "Cole Palmer",
+  "age": 24,
+  "role": "attacking midfield",
+  "club": "Chelsea FC",
+  "value": 100.0,
+  "model": 91.6,
+  "tags": [
+   70,
+   100.0,
+   140,
+   200
+  ]
+ },
+ {
+  "name": "Robert Lewandowski",
+  "age": 37,
+  "role": "centre-forward",
+  "club": "FC Barcelona",
+  "value": 7.0,
+  "model": 6.1,
+  "tags": [
+   2.5,
+   3.5,
+   5,
+   7.0
+  ]
+ },
+ {
+  "name": "Victor Osimhen",
+  "age": 27,
+  "role": "centre-forward",
+  "club": "Galatasaray",
+  "value": 75.0,
+  "model": 43.0,
+  "tags": [
+   75.0,
+   100,
+   140,
+   200
+  ]
+ },
+ {
+  "name": "Rodri",
+  "age": 29,
+  "role": "defensive midfield",
+  "club": "Manchester City",
+  "value": 50.0,
+  "model": 8.4,
+  "tags": [
+   50.0,
+   70,
+   100,
+   140
+  ]
+ },
+ {
+  "name": "Pau Cubarsí",
+  "age": 19,
+  "role": "centre-back",
+  "club": "FC Barcelona",
+  "value": 80.0,
+  "model": 108.4,
+  "tags": [
+   40,
+   55,
+   80.0,
+   110
+  ]
+ },
+ {
+  "name": "Manuel Neuer",
+  "age": 40,
+  "role": "goalkeeper",
+  "club": "Bayern Munich",
+  "value": 4.0,
+  "model": 2.3,
+  "tags": [
+   1.5,
+   2.0,
+   3.0,
+   4.0
+  ]
+ },
+ {
+  "name": "Bukayo Saka",
+  "age": 24,
+  "role": "right winger",
+  "club": "Arsenal FC",
+  "value": 110.0,
+  "model": 111.4,
+  "tags": [
+   80,
+   110.0,
+   150,
+   210
+  ]
+ },
+ {
+  "name": "Antoine Griezmann",
+  "age": 35,
+  "role": "second striker",
+  "club": "Atlético de Madrid",
+  "value": 8.0,
+  "model": 4.0,
+  "tags": [
+   8.0,
+   11,
+   15,
+   20
+  ]
+ },
+ {
+  "name": "Khvicha Kvaratskhelia",
+  "age": 25,
+  "role": "left winger",
+  "club": "Paris Saint-Germain",
+  "value": 140.0,
+  "model": 85.7,
+  "tags": [
+   70,
+   100,
+   140.0,
+   200
+  ]
+ },
+ {
+  "name": "Casemiro",
+  "age": 34,
+  "role": "defensive midfield",
+  "club": "Manchester United",
+  "value": 6.0,
+  "model": 5.3,
+  "tags": [
+   2.0,
+   3.0,
+   4.5,
+   6.0
+  ]
+ },
+ {
+  "name": "Phil Foden",
+  "age": 26,
+  "role": "attacking midfield",
+  "club": "Manchester City",
+  "value": 70.0,
+  "model": 66.4,
+  "tags": [
+   50,
+   70.0,
+   100,
+   140
+  ]
+ },
+ {
+  "name": "Alphonso Davies",
+  "age": 25,
+  "role": "left-back",
+  "club": "Bayern Munich",
+  "value": 40.0,
+  "model": 14.6,
+  "tags": [
+   40.0,
+   55,
+   75,
+   100
+  ]
+ },
+ {
+  "name": "Jude Bellingham",
+  "age": 22,
+  "role": "attacking midfield",
+  "club": "Real Madrid",
+  "value": 130.0,
+  "model": 103.6,
+  "tags": [
+   70,
+   95,
+   130.0,
+   180
+  ]
+ },
+ {
+  "name": "Kyle Walker",
+  "age": 36,
+  "role": "right-back",
+  "club": "Burnley FC",
+  "value": 1.5,
+  "model": 1.1,
+  "tags": [
+   1.0,
+   1.5,
+   2.0,
+   3.0
+  ]
+ },
+ {
+  "name": "Viktor Gyökeres",
+  "age": 28,
+  "role": "centre-forward",
+  "club": "Arsenal FC",
+  "value": 65.0,
+  "model": 92.2,
+  "tags": [
+   45,
+   65.0,
+   90,
+   130
+  ]
+ },
+ {
+  "name": "David de Gea",
+  "age": 35,
+  "role": "goalkeeper",
+  "club": "ACF Fiorentina",
+  "value": 3.5,
+  "model": 1.7,
+  "tags": [
+   2.5,
+   3.5,
+   5.0,
+   7
+  ]
+ },
+ {
+  "name": "Michael Olise",
+  "age": 24,
+  "role": "right winger",
+  "club": "Bayern Munich",
+  "value": 150.0,
+  "model": 127.4,
+  "tags": [
+   80,
+   110,
+   150.0,
+   210
+  ]
+ },
+ {
+  "name": "Scott McTominay",
+  "age": 29,
+  "role": "central midfield",
+  "club": "SSC Napoli",
+  "value": 40.0,
+  "model": 23.6,
+  "tags": [
+   20,
+   30,
+   40.0,
+   55
+  ]
+ },
+ {
+  "name": "Trent Alexander-Arnold",
+  "age": 27,
+  "role": "right-back",
+  "club": "Real Madrid",
+  "value": 60.0,
+  "model": 38.3,
+  "tags": [
+   30,
+   45,
+   60.0,
+   85
+  ]
+ },
+ {
+  "name": "Alisson",
+  "age": 33,
+  "role": "goalkeeper",
+  "club": "Liverpool FC",
+  "value": 15.0,
+  "model": 5.9,
+  "tags": [
+   15.0,
+   20,
+   30,
+   40
+  ]
+ },
+ {
+  "name": "Vitinha",
+  "age": 26,
+  "role": "defensive midfield",
+  "club": "Paris Saint-Germain",
+  "value": 140.0,
+  "model": 66.3,
+  "tags": [
+   70,
+   100,
+   140.0,
+   200
+  ]
+ },
+ {
+  "name": "James Milner",
+  "age": 40,
+  "role": "central midfield",
+  "club": "Brighton & Hove Albion",
+  "value": 0.5,
+  "model": 0.5,
+  "tags": [
+   0.5,
+   1.0,
+   1.5,
+   2.0
+  ]
+ },
+ {
+  "name": "Alexander Isak",
+  "age": 26,
+  "role": "centre-forward",
+  "club": "Liverpool FC",
+  "value": 85.0,
+  "model": 38.7,
+  "tags": [
+   60,
+   85.0,
+   120,
+   170
+  ]
+ },
+ {
+  "name": "Marcus Rashford",
+  "age": 28,
+  "role": "left winger",
+  "club": "FC Barcelona",
+  "value": 40.0,
+  "model": 38.0,
+  "tags": [
+   20,
+   30,
+   40.0,
+   55
+  ]
+ },
+ {
+  "name": "Nico Paz",
+  "age": 21,
+  "role": "attacking midfield",
+  "club": "Como 1907",
+  "value": 80.0,
+  "model": 50.4,
+  "tags": [
+   40,
+   55,
+   80.0,
+   110
+  ]
+ },
+ {
+  "name": "Thibaut Courtois",
+  "age": 34,
+  "role": "goalkeeper",
+  "club": "Real Madrid",
+  "value": 15.0,
+  "model": 6.3,
+  "tags": [
+   15.0,
+   20,
+   30,
+   40
+  ]
+ },
+ {
+  "name": "Declan Rice",
+  "age": 27,
+  "role": "central midfield",
+  "club": "Arsenal FC",
+  "value": 120.0,
+  "model": 94.4,
+  "tags": [
+   60,
+   85,
+   120.0,
+   170
+  ]
+ },
+ {
+  "name": "Antonio Rüdiger",
+  "age": 33,
+  "role": "centre-back",
+  "club": "Real Madrid",
+  "value": 6.0,
+  "model": 6.6,
+  "tags": [
+   6.0,
+   8,
+   11,
+   15
+  ]
+ },
+ {
+  "name": "Jamal Musiala",
+  "age": 23,
+  "role": "attacking midfield",
+  "club": "Bayern Munich",
+  "value": 100.0,
+  "model": 52.1,
+  "tags": [
+   70,
+   100.0,
+   140,
+   200
+  ]
+ },
+ {
+  "name": "Christian Pulisic",
+  "age": 27,
+  "role": "right winger",
+  "club": "AC Milan",
+  "value": 40.0,
+  "model": 37.6,
+  "tags": [
+   20,
+   30,
+   40.0,
+   55
+  ]
+ },
+ {
+  "name": "Raphinha",
+  "age": 29,
+  "role": "left winger",
+  "club": "FC Barcelona",
+  "value": 70.0,
+  "model": 74.2,
+  "tags": [
+   50,
+   70.0,
+   100,
+   140
+  ]
+ },
+ {
+  "name": "Gianluigi Donnarumma",
+  "age": 27,
+  "role": "goalkeeper",
+  "club": "Manchester City",
+  "value": 45.0,
+  "model": 42.1,
+  "tags": [
+   20,
+   30,
+   45.0,
+   65
+  ]
+ },
+ {
+  "name": "Kylian Mbappé",
+  "age": 27,
+  "role": "centre-forward",
+  "club": "Real Madrid",
+  "value": 180.0,
+  "model": 140.6,
+  "tags": [
+   70,
+   95,
+   130,
+   180.0
+  ]
+ }
+]
