@@ -1,10 +1,17 @@
 {
  "day": "2026-12-26",
  "round": 1,
- "guesses": {},
+ "guesses": {
+  "17mohak": "four"
+ },
  "last": {
   "round": 0,
   "guesses": {}
  },
- "scores": {}
+ "scores": {
+  "17mohak": [
+   0,
+   1
+  ]
+ }
 }
