@@ -2,16 +2,30 @@
 
 40, central midfield, AC Milan
 
-- [€3.5M](https://github.com/17mohak/17mohak/issues/new?title=price%3A+A&body=Submit+this+and+the+answer+will+show+up+below+shortly.)
-- [€5M](https://github.com/17mohak/17mohak/issues/new?title=price%3A+B&body=Submit+this+and+the+answer+will+show+up+below+shortly.)
-- [€7M](https://github.com/17mohak/17mohak/issues/new?title=price%3A+C&body=Submit+this+and+the+answer+will+show+up+below+shortly.)
-- [€10M](https://github.com/17mohak/17mohak/issues/new?title=price%3A+D&body=Submit+this+and+the+answer+will+show+up+below+shortly.)
+<details name="price">
+<summary>A: €3.5M</summary>
 
-# Mutate the K
+Good eye. FairValue never trained on him, and said less. The market said €3.5M and FairValue said €3.1M.
+</details>
 
-Swap one base of the CFTR gene for:
+<details name="price">
+<summary>B: €5M</summary>
 
-- [A](https://github.com/17mohak/17mohak/issues/new?title=dna%3A+A&body=Submit+this+and+the+answer+will+show+up+below+shortly.)
-- [C](https://github.com/17mohak/17mohak/issues/new?title=dna%3A+C&body=Submit+this+and+the+answer+will+show+up+below+shortly.)
-- [G](https://github.com/17mohak/17mohak/issues/new?title=dna%3A+G&body=Submit+this+and+the+answer+will+show+up+below+shortly.)
-- [T](https://github.com/17mohak/17mohak/issues/new?title=dna%3A+T&body=Submit+this+and+the+answer+will+show+up+below+shortly.)
+Too high. He was worth less than €5M. Have another go.
+</details>
+
+<details name="price">
+<summary>C: €7M</summary>
+
+Too high. He was worth less than €7M. Have another go.
+</details>
+
+<details name="price">
+<summary>D: €10M</summary>
+
+Too high. He was worth less than €10M. Have another go.
+</details>
+
+# Today's mutation
+
+Day 1: G became T. Codon 491 went from cysteine to phenylalanine.
