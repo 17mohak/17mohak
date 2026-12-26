@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/17mohak/17mohak/live/xray.svg">
-  <img src="https://raw.githubusercontent.com/17mohak/17mohak/live/mohak.svg" width="100%" alt="MOHAK in huge letters, each filled with real material from one project: GPT-2 predictions, football valuation gaps, an insurance policy with its exclusions highlighted, the waveform of White Ferrari, and a gene that visitors have mutated.">
+  <img src="https://raw.githubusercontent.com/17mohak/17mohak/live/mohak.svg" width="100%" alt="MOHAK in huge letters, each filled with real material from one project: GPT-2 predictions, football valuation gaps, an insurance policy with its exclusions highlighted, the waveform of White Ferrari, and a gene that mutates daily.">
 </picture>
 
 # I build things that show their working
@@ -66,25 +66,43 @@ I'm Mohak. I like taking something opaque and opening it up until you can see wh
 
 ### What's he worth?
 
-One footballer a week, four price tags, one real. Your click opens a GitHub issue that's already filled in. Submit it and you'll find out what the market said, and what FairValue thought.
+One footballer a week, four price tags, one real. Pick yours, then open it.
 
-<img src="https://raw.githubusercontent.com/17mohak/17mohak/live/player.svg" width="100%" alt="This week's player. The text version is linked below.">
+<img src="https://raw.githubusercontent.com/17mohak/17mohak/live/player.svg" width="100%" alt="This week's player and four price tags. The text version is linked below.">
 
-<a href="https://github.com/17mohak/17mohak/issues/new?title=price%3A+A&body=Submit+this+and+the+answer+will+show+up+below+shortly."><img src="https://raw.githubusercontent.com/17mohak/17mohak/live/price-a.svg" width="415" alt="Price tag A"></a> <a href="https://github.com/17mohak/17mohak/issues/new?title=price%3A+B&body=Submit+this+and+the+answer+will+show+up+below+shortly."><img src="https://raw.githubusercontent.com/17mohak/17mohak/live/price-b.svg" width="415" alt="Price tag B"></a> <a href="https://github.com/17mohak/17mohak/issues/new?title=price%3A+C&body=Submit+this+and+the+answer+will+show+up+below+shortly."><img src="https://raw.githubusercontent.com/17mohak/17mohak/live/price-c.svg" width="415" alt="Price tag C"></a> <a href="https://github.com/17mohak/17mohak/issues/new?title=price%3A+D&body=Submit+this+and+the+answer+will+show+up+below+shortly."><img src="https://raw.githubusercontent.com/17mohak/17mohak/live/price-d.svg" width="415" alt="Price tag D"></a>
+<details name="price">
+<summary><b>I say A</b></summary>
+<br>
+<img src="https://raw.githubusercontent.com/17mohak/17mohak/live/result-a.svg" width="100%" alt="How close A was. The text version is linked below.">
+</details>
 
-<img src="https://raw.githubusercontent.com/17mohak/17mohak/live/answer.svg" width="415" alt="The last player, priced by the market and by FairValue"> <img src="https://raw.githubusercontent.com/17mohak/17mohak/live/scouts.svg" width="415" alt="The visitors with the best eye for a price">
+<details name="price">
+<summary><b>I say B</b></summary>
+<br>
+<img src="https://raw.githubusercontent.com/17mohak/17mohak/live/result-b.svg" width="100%" alt="How close B was. The text version is linked below.">
+</details>
+
+<details name="price">
+<summary><b>I say C</b></summary>
+<br>
+<img src="https://raw.githubusercontent.com/17mohak/17mohak/live/result-c.svg" width="100%" alt="How close C was. The text version is linked below.">
+</details>
+
+<details name="price">
+<summary><b>I say D</b></summary>
+<br>
+<img src="https://raw.githubusercontent.com/17mohak/17mohak/live/result-d.svg" width="100%" alt="How close D was. The text version is linked below.">
+</details>
+
+<sub>Can't see the pictures? <a href="https://github.com/17mohak/17mohak/blob/live/play.md">Play as text</a>.</sub>
 
 <br>
 
-### Mutate my name
+### My name is mutating
 
-You get to change one base of the DNA in my K, for good. Pick a letter. Where it lands is random, and the reply tells you what it would do to the protein.
+One base of the DNA in my K changes every day. The white squares are the last seven.
 
-<img src="https://raw.githubusercontent.com/17mohak/17mohak/live/mutations.svg" width="100%" alt="How many bases visitors have changed so far, and the latest one">
-
-<a href="https://github.com/17mohak/17mohak/issues/new?title=dna%3A+A&body=Submit+this+and+the+answer+will+show+up+below+shortly."><img src="https://raw.githubusercontent.com/17mohak/17mohak/live/base-a.svg" width="24%" alt="Swap in A"></a> <a href="https://github.com/17mohak/17mohak/issues/new?title=dna%3A+C&body=Submit+this+and+the+answer+will+show+up+below+shortly."><img src="https://raw.githubusercontent.com/17mohak/17mohak/live/base-c.svg" width="24%" alt="Swap in C"></a> <a href="https://github.com/17mohak/17mohak/issues/new?title=dna%3A+G&body=Submit+this+and+the+answer+will+show+up+below+shortly."><img src="https://raw.githubusercontent.com/17mohak/17mohak/live/base-g.svg" width="24%" alt="Swap in G"></a> <a href="https://github.com/17mohak/17mohak/issues/new?title=dna%3A+T&body=Submit+this+and+the+answer+will+show+up+below+shortly."><img src="https://raw.githubusercontent.com/17mohak/17mohak/live/base-t.svg" width="24%" alt="Swap in T"></a>
-
-<sub>Can't see the pictures? <a href="https://github.com/17mohak/17mohak/blob/live/play.md">Play both as text</a>.</sub>
+<img src="https://raw.githubusercontent.com/17mohak/17mohak/live/mutation.svg" width="100%" alt="Today's mutation, and what it would do to the protein">
 
 <br>
 
@@ -110,8 +128,8 @@ Every groove is a week, oldest at the rim, and darker green means busier. The ne
 - **O**: 14 European leagues. The longer the lane, the further the market sits above the model for non-UEFA players.
 - **H**: the sample policy that ships with The Fine Print. The insurer is invented.
 - **A**: the loudness of White Ferrari by Frank Ocean, all four minutes, read left to right and top to bottom.
-- **K**: part of the human CFTR gene, from NCBI record NM_000492.4, with `ATG TAG CAT GCT AAA` written over it. The O is pyrrolysine, an amino acid only some microbes use. White squares are bases that visitors changed.
+- **K**: part of the human CFTR gene, from NCBI record NM_000492.4, with `ATG TAG CAT GCT AAA` written over it. The O is pyrrolysine, an amino acid only some microbes use. White squares are the last seven days of mutations.
 
-The letters are plain SVG, drawn by [`build.py`](build.py). The games and the record are redrawn by [a GitHub Action](.github/workflows/live.yml).
+The letters are plain SVG, drawn by [`build.py`](build.py). The player, the K and the record are redrawn by [a GitHub Action](.github/workflows/live.yml).
 
 </details>

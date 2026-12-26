@@ -1,5 +1,5 @@
-"""The K. Visitors change one base each, and the reply says what that does to the CFTR protein."""
-import json, pathlib, random
+"""The K. One base of it changes every day, and the caption says what that does to the CFTR protein."""
+import datetime as dt, json, pathlib, random
 
 HERE = pathlib.Path(__file__).parent
 GENE = json.loads((HERE / "gene.json").read_text(encoding="utf8"))
@@ -11,27 +11,26 @@ AA = dict(zip((a + b + c for a in "TCAG" for b in "TCAG" for c in "TCAG"), "FFLL
 FULL = dict(A="alanine", R="arginine", N="asparagine", D="aspartic acid", C="cysteine", Q="glutamine", E="glutamic acid", G="glycine", H="histidine", I="isoleucine",
             L="leucine", K="lysine", M="methionine", F="phenylalanine", P="proline", S="serine", T="threonine", W="tryptophan", Y="tyrosine", V="valine")
 
-def sequence(edits):
-    s = list(SEQ)
-    for e in edits: s[e["n"]] = e["to"]
-    return "".join(s)
+BORN = dt.date(2026, 12, 26)   # day 1
+RECENT = 7                     # how many of the latest changes get a white square
 
-def mutate(edits, user, base, seed):
-    """Swap one visible base for `base`. Returns (edit, reply)."""
-    s = sequence(edits); fresh = {e["n"] for e in edits}
-    spots = [n for n in GENE["cells"] if s[n] != base and n not in fresh] or [n for n in GENE["cells"] if s[n] != base]
-    n = random.Random(seed).choice(spots); c = CDNA + n; start = n - (c - 1) % 3; num = (c - 1) // 3 + 1
-    old = s[start:start + 3]; new = (s[:n] + base + s[n + 1:])[start:start + 3]; a, b = AA[old], AA[new]
-    if a == b: kind, says = "silent", f"Codon {num} still means {FULL.get(a, 'stop')}, so the protein wouldn't notice."
-    elif b == "*": kind, says = "early stop", f"Codon {num} used to mean {FULL[a]}. Now it means stop, so the protein would be cut short there."
-    elif a == "*": kind, says = "stop lost", f"Codon {num} used to mean stop. Now it means {FULL[b]}, so the protein would run on."
-    else: kind, says = "new amino acid", f"Codon {num} used to mean {FULL[a]}. Now it means {FULL[b]}."
-    edit = {"n": n, "from": s[n], "to": base, "user": user, "kind": kind}
-    return edit, (f"**You mutated my name.** One {s[n]} in the K is now a {base}, at position {c} of the CFTR gene.\n\n{says}\n\n"
-                  "It'll show up as a white square in the K at the top of [my profile](https://github.com/17mohak) in a few minutes.")
+def history(today):
+    """Every change so far, worked out from the date alone, so there is nothing to save and a missed day fixes itself."""
+    s, out = list(SEQ), []
+    for day in range(1, (today - BORN).days + 2):
+        rnd = random.Random(f"mohak {day}"); lately = {e["n"] for e in out[-60:]}
+        n = rnd.choice([n for n in GENE["cells"] if n not in lately]); old = s[n]; new = rnd.choice([b for b in "ACGT" if b != old])
+        c = CDNA + n; start = n - (c - 1) % 3; before = AA["".join(s[start:start + 3])]; s[n] = new; after = AA["".join(s[start:start + 3])]
+        out.append({"day": day, "n": n, "from": old, "to": new, "codon": (c - 1) // 3 + 1, "before": before, "after": after})
+    return out
+
+def caption(e):
+    if e["before"] == e["after"]: return f"Codon {e['codon']} still means {FULL.get(e['after'], 'stop')}, so nothing changes."
+    return f"Codon {e['codon']} went from {FULL.get(e['before'], 'stop')} to {FULL.get(e['after'], 'stop')}."
 
 def draw(edits=(), xray=False):
-    s = sequence(edits); mine = {e["n"] for e in edits}; o = []; lit = []
+    s = list(SEQ); mine = {e["n"] for e in edits[-RECENT:]}; o = []; lit = []
+    for e in edits: s[e["n"]] = e["to"]
     tint = dict.fromkeys("ACGT", "#6fb4de") if xray else {"A": "#06336b", "C": "#0b4fa8", "G": "#06336b", "T": "#0b4fa8"}
     def cell(b, x, y, fg, bg=None):
         back = f'<rect x="{x:g}" y="{y}" width="{CW+.3:.1f}" height="{CH}" fill="{bg}"/>' if bg else ""
