@@ -1,0 +1,22 @@
+name: live
+on:
+  issues:
+    types: [opened]
+  schedule:
+    - cron: "7 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  live:
+    if: github.repository == '17mohak/17mohak' && (github.event_name != 'issues' || startsWith(github.event.issue.title, 'gpt2:'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 live/run.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}

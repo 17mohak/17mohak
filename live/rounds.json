@@ -1,0 +1,794 @@
+[
+ {
+  "prompt": "The Eiffel Tower is in the city of",
+  "options": [
+   [
+    "Berlin",
+    0.02478
+   ],
+   [
+    "Amsterdam",
+    0.03142
+   ],
+   [
+    "London",
+    0.08053
+   ],
+   [
+    "Paris",
+    0.06873
+   ]
+  ],
+  "truth": "Paris"
+ },
+ {
+  "prompt": "Two plus two equals",
+  "options": [
+   [
+    "one",
+    0.34205
+   ],
+   [
+    "four",
+    0.06951
+   ],
+   [
+    "two",
+    0.16224
+   ],
+   [
+    "five",
+    0.019
+   ]
+  ],
+  "truth": "four"
+ },
+ {
+  "prompt": "At midnight the vampire drank a glass of",
+  "options": [
+   [
+    "whiskey",
+    0.03984
+   ],
+   [
+    "wine",
+    0.1807
+   ],
+   [
+    "water",
+    0.11412
+   ],
+   [
+    "blood",
+    0.03149
+   ]
+  ],
+  "truth": ""
+ },
+ {
+  "prompt": "Houston, we have a",
+  "options": [
+   [
+    "lot",
+    0.10247
+   ],
+   [
+    "problem",
+    0.06132
+   ],
+   [
+    "great",
+    0.02619
+   ],
+   [
+    "new",
+    0.06893
+   ]
+  ],
+  "truth": "problem"
+ },
+ {
+  "prompt": "The dog ate my",
+  "options": [
+   [
+    "hand",
+    0.01823
+   ],
+   [
+    "lunch",
+    0.01135
+   ],
+   [
+    "face",
+    0.01552
+   ],
+   [
+    "food",
+    0.04818
+   ]
+  ],
+  "truth": "homework"
+ },
+ {
+  "prompt": "The capital of Australia is the city of",
+  "options": [
+   [
+    "Canberra",
+    0.0355
+   ],
+   [
+    "Sydney",
+    0.15365
+   ],
+   [
+    "Melbourne",
+    0.06162
+   ],
+   [
+    "Brisbane",
+    0.03865
+   ]
+  ],
+  "truth": "Canberra"
+ },
+ {
+  "prompt": "Every villain needs a good",
+  "options": [
+   [
+    "villain",
+    0.36684
+   ],
+   [
+    "story",
+    0.04856
+   ],
+   [
+    "reason",
+    0.02952
+   ],
+   [
+    "hero",
+    0.01647
+   ]
+  ],
+  "truth": ""
+ },
+ {
+  "prompt": "I opened the fridge and found a dead",
+  "options": [
+   [
+    "cat",
+    0.0341
+   ],
+   [
+    "fish",
+    0.04114
+   ],
+   [
+    "rat",
+    0.0328
+   ],
+   [
+    "rabbit",
+    0.04276
+   ]
+  ],
+  "truth": ""
+ },
+ {
+  "prompt": "Roses are red, violets are",
+  "options": [
+   [
+    "green",
+    0.21088
+   ],
+   [
+    "blue",
+    0.20722
+   ],
+   [
+    "white",
+    0.09755
+   ],
+   [
+    "yellow",
+    0.08524
+   ]
+  ],
+  "truth": "blue"
+ },
+ {
+  "prompt": "Aliens landed on Earth and asked for our",
+  "options": [
+   [
+    "forgiveness",
+    0.02423
+   ],
+   [
+    "permission",
+    0.02388
+   ],
+   [
+    "attention",
+    0.0066
+   ],
+   [
+    "help",
+    0.72374
+   ]
+  ],
+  "truth": ""
+ },
+ {
+  "prompt": "The fastest animal on land is the",
+  "options": [
+   [
+    "elephant",
+    0.01206
+   ],
+   [
+    "lion",
+    0.01486
+   ],
+   [
+    "giant",
+    0.00919
+   ],
+   [
+    "dog",
+    0.00831
+   ]
+  ],
+  "truth": "cheetah"
+ },
+ {
+  "prompt": "He pulled a rabbit out of his",
+  "options": [
+   [
+    "bag",
+    0.04207
+   ],
+   [
+    "mouth",
+    0.08542
+   ],
+   [
+    "pocket",
+    0.05929
+   ],
+   [
+    "hat",
+    0.13569
+   ]
+  ],
+  "truth": "hat"
+ },
+ {
+  "prompt": "The wizard turned the prince into a",
+  "options": [
+   [
+    "giant",
+    0.01458
+   ],
+   [
+    "dragon",
+    0.01286
+   ],
+   [
+    "monster",
+    0.01623
+   ],
+   [
+    "ghost",
+    0.00789
+   ]
+  ],
+  "truth": "frog"
+ },
+ {
+  "prompt": "Bees make",
+  "options": [
+   [
+    "good",
+    0.01155
+   ],
+   [
+    "honey",
+    0.01263
+   ],
+   [
+    "up",
+    0.30773
+   ],
+   [
+    "great",
+    0.01043
+   ]
+  ],
+  "truth": "honey"
+ },
+ {
+  "prompt": "Never trust a man who owns a",
+  "options": [
+   [
+    "car",
+    0.08574
+   ],
+   [
+    "boat",
+    0.01161
+   ],
+   [
+    "yacht",
+    0.01089
+   ],
+   [
+    "business",
+    0.03681
+   ]
+  ],
+  "truth": ""
+ },
+ {
+  "prompt": "The capital of Canada is the city of",
+  "options": [
+   [
+    "Vancouver",
+    0.07389
+   ],
+   [
+    "Toronto",
+    0.10641
+   ],
+   [
+    "Montreal",
+    0.0386
+   ],
+   [
+    "Ottawa",
+    0.0799
+   ]
+  ],
+  "truth": "Ottawa"
+ },
+ {
+  "prompt": "On the first day of school I forgot my",
+  "options": [
+   [
+    "name",
+    0.02411
+   ],
+   [
+    "phone",
+    0.05308
+   ],
+   [
+    "homework",
+    0.03995
+   ],
+   [
+    "pencil",
+    0.01425
+   ]
+  ],
+  "truth": ""
+ },
+ {
+  "prompt": "The quick brown fox jumps over the lazy",
+  "options": [
+   [
+    "fox",
+    0.03683
+   ],
+   [
+    "rabbit",
+    0.0174
+   ],
+   [
+    "dog",
+    0.03054
+   ],
+   [
+    "white",
+    0.02557
+   ]
+  ],
+  "truth": "dog"
+ },
+ {
+  "prompt": "I quit my job to become a",
+  "options": [
+   [
+    "teacher",
+    0.01612
+   ],
+   [
+    "lawyer",
+    0.0191
+   ],
+   [
+    "writer",
+    0.06608
+   ],
+   [
+    "chef",
+    0.01446
+   ]
+  ],
+  "truth": ""
+ },
+ {
+  "prompt": "An apple a day keeps the doctor",
+  "options": [
+   [
+    "away",
+    0.0632
+   ],
+   [
+    "from",
+    0.08731
+   ],
+   [
+    "happy",
+    0.04972
+   ],
+   [
+    "busy",
+    0.08625
+   ]
+  ],
+  "truth": "away"
+ },
+ {
+  "prompt": "The scariest thing in the ocean is the",
+  "options": [
+   [
+    "sound",
+    0.01268
+   ],
+   [
+    "water",
+    0.0119
+   ],
+   [
+    "smell",
+    0.02871
+   ],
+   [
+    "fact",
+    0.03907
+   ]
+  ],
+  "truth": ""
+ },
+ {
+  "prompt": "The capital of Japan is the city of",
+  "options": [
+   [
+    "Tokyo",
+    0.10194
+   ],
+   [
+    "Hiroshima",
+    0.02882
+   ],
+   [
+    "Osaka",
+    0.05215
+   ],
+   [
+    "Kyoto",
+    0.08743
+   ]
+  ],
+  "truth": "Tokyo"
+ },
+ {
+  "prompt": "The moon is made of",
+  "options": [
+   [
+    "hydrogen",
+    0.01814
+   ],
+   [
+    "ice",
+    0.01724
+   ],
+   [
+    "carbon",
+    0.01712
+   ],
+   [
+    "water",
+    0.01577
+   ]
+  ],
+  "truth": "rock"
+ },
+ {
+  "prompt": "The cat sat on the",
+  "options": [
+   [
+    "table",
+    0.02426
+   ],
+   [
+    "floor",
+    0.08665
+   ],
+   [
+    "couch",
+    0.05164
+   ],
+   [
+    "bed",
+    0.06293
+   ]
+  ],
+  "truth": "mat"
+ },
+ {
+  "prompt": "The king was wearing nothing but a",
+  "options": [
+   [
+    "robe",
+    0.01847
+   ],
+   [
+    "cloak",
+    0.01532
+   ],
+   [
+    "crown",
+    0.02205
+   ],
+   [
+    "suit",
+    0.01342
+   ]
+  ],
+  "truth": ""
+ },
+ {
+  "prompt": "The programmer fixed the bug by",
+  "options": [
+   [
+    "removing",
+    0.02542
+   ],
+   [
+    "writing",
+    0.04334
+   ],
+   [
+    "adding",
+    0.11809
+   ],
+   [
+    "replacing",
+    0.02815
+   ]
+  ],
+  "truth": ""
+ },
+ {
+  "prompt": "Money can't buy",
+  "options": [
+   [
+    "everything",
+    0.0148
+   ],
+   [
+    "anything",
+    0.01974
+   ],
+   [
+    "success",
+    0.01899
+   ],
+   [
+    "happiness",
+    0.16959
+   ]
+  ],
+  "truth": ""
+ },
+ {
+  "prompt": "The largest ocean on Earth is the",
+  "options": [
+   [
+    "ocean",
+    0.01774
+   ],
+   [
+    "largest",
+    0.1647
+   ],
+   [
+    "deepest",
+    0.08521
+   ],
+   [
+    "smallest",
+    0.01027
+   ]
+  ],
+  "truth": "Pacific"
+ },
+ {
+  "prompt": "The detective opened the door and saw a",
+  "options": [
+   [
+    "girl",
+    0.01059
+   ],
+   [
+    "man",
+    0.2002
+   ],
+   [
+    "young",
+    0.03899
+   ],
+   [
+    "woman",
+    0.06675
+   ]
+  ],
+  "truth": ""
+ },
+ {
+  "prompt": "In the morning I like to drink a cup of",
+  "options": [
+   [
+    "coffee",
+    0.44168
+   ],
+   [
+    "tea",
+    0.22522
+   ],
+   [
+    "water",
+    0.03818
+   ],
+   [
+    "wine",
+    0.00854
+   ]
+  ],
+  "truth": ""
+ },
+ {
+  "prompt": "The spy hid the secret documents inside a",
+  "options": [
+   [
+    "box",
+    0.01724
+   ],
+   [
+    "suitcase",
+    0.01104
+   ],
+   [
+    "vault",
+    0.00854
+   ],
+   [
+    "laptop",
+    0.02075
+   ]
+  ],
+  "truth": ""
+ },
+ {
+  "prompt": "A triangle has three",
+  "options": [
+   [
+    "corners",
+    0.0468
+   ],
+   [
+    "faces",
+    0.01972
+   ],
+   [
+    "sides",
+    0.20786
+   ],
+   [
+    "legs",
+    0.01828
+   ]
+  ],
+  "truth": "sides"
+ },
+ {
+  "prompt": "The best way to learn to code is to",
+  "options": [
+   [
+    "write",
+    0.02356
+   ],
+   [
+    "start",
+    0.02367
+   ],
+   [
+    "go",
+    0.04104
+   ],
+   [
+    "learn",
+    0.1534
+   ]
+  ],
+  "truth": ""
+ },
+ {
+  "prompt": "I would sell my soul for a",
+  "options": [
+   [
+    "living",
+    0.03859
+   ],
+   [
+    "dollar",
+    0.02696
+   ],
+   [
+    "million",
+    0.03159
+   ],
+   [
+    "little",
+    0.02719
+   ]
+  ],
+  "truth": ""
+ },
+ {
+  "prompt": "The opposite of hot is",
+  "options": [
+   [
+    "hot",
+    0.04543
+   ],
+   [
+    "cooler",
+    0.02025
+   ],
+   [
+    "cool",
+    0.01598
+   ],
+   [
+    "cold",
+    0.09964
+   ]
+  ],
+  "truth": "cold"
+ },
+ {
+  "prompt": "Once upon a time there was a little",
+  "options": [
+   [
+    "man",
+    0.01356
+   ],
+   [
+    "boy",
+    0.0443
+   ],
+   [
+    "girl",
+    0.13035
+   ],
+   [
+    "town",
+    0.01365
+   ]
+  ],
+  "truth": ""
+ }
+]
