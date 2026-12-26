@@ -1,17 +1,11 @@
 {
- "day": "2026-12-26",
+ "week": "2026-W52",
  "round": 1,
- "guesses": {
-  "17mohak": "four"
- },
+ "guesses": {},
  "last": {
   "round": 0,
   "guesses": {}
  },
- "scores": {
-  "17mohak": [
-   0,
-   1
-  ]
- }
+ "scores": {},
+ "edits": []
 }
