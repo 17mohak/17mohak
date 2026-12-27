@@ -1,18 +1,14 @@
 """Runs daily in GitHub Actions. Redraws the pictures on the `live` branch, which the profile README points at.
-They stay off the default branch so the daily commit never shows up in the contributions it draws."""
-import datetime as dt, json, os, pathlib, subprocess, sys, tempfile, urllib.request
-import game, record
+They stay off the default branch so these commits never count as contributions."""
+import datetime as dt, pathlib, subprocess, sys, tempfile
+import game
 
 def git(*a, cwd=None, check=True):
     r = subprocess.run(["git", *a], cwd=cwd, capture_output=True, text=True)
     if check and r.returncode: sys.exit(f"git {a[0]} failed: {r.stderr}")
     return r
 
-login = os.environ["GITHUB_REPOSITORY"].split("/")[0]
-req = urllib.request.Request(os.environ["GITHUB_GRAPHQL_URL"], json.dumps({"query": record.QUERY, "variables": {"login": login}}).encode(),
-                             headers={"Authorization": f"Bearer {os.environ['GITHUB_TOKEN']}", "Content-Type": "application/json"})
-with urllib.request.urlopen(req, timeout=30) as r: user = json.load(r)["data"]["user"]
-files = {**game.render(dt.datetime.now(dt.timezone.utc).date()), "record.svg": record.draw(user)}
+files = game.render(dt.datetime.now(dt.timezone.utc).date())
 who = ["-c", "user.name=" + git("log", "-1", "--format=%an").stdout.strip(), "-c", "user.email=" + git("log", "-1", "--format=%ae").stdout.strip()]
 
 with tempfile.TemporaryDirectory() as tmp:
