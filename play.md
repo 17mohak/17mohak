@@ -25,7 +25,3 @@ Too high. He was worth less than €7M. Have another go.
 
 Too high. He was worth less than €10M. Have another go.
 </details>
-
-# Today's mutation
-
-Day 1: G became T. Codon 491 went from cysteine to phenylalanine.
