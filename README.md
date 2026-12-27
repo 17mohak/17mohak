@@ -11,7 +11,7 @@
 <table>
 <tr><td align="center"><b>2</b></td><td><b>Jewelry Try-On</b><br>Puts jewellery or clothes on a photo while keeping the rest of it untouched.<br><a href="https://github.com/17mohak/gemini-jewelry-virtual-tryon">code</a></td></tr>
 <tr><td align="center"><b>3</b></td><td><b>SmartClassScheduler</b><br>Builds a university’s weekly timetable with no clashes, then lets you drag classes and see problems before you cause them.<br><a href="https://smartclassscheduler.web.app">live</a> · <a href="https://github.com/17mohak/SmartClassScheduler">code</a></td></tr>
-<tr><td align="center"><b>4</b></td><td><b>Crawl Engine</b><br>Turns a website into clean Markdown, with every page’s source recorded.<br>finished</td></tr>
+<tr><td align="center"><b>4</b></td><td><b>Crawl Engine</b><br>Turns a website into clean Markdown, with every page’s source recorded.<br><a href="https://github.com/17mohak/crawl-engine">code</a></td></tr>
 <tr><td align="center"><b>5</b></td><td><b>RotMax</b><br>Turns study notes into a short, captioned, very silly video.<br><a href="https://github.com/17mohak/RotMax">code</a></td></tr>
 </table>
 
