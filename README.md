@@ -1,4 +1,4 @@
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="art/xi-tall-light.svg"><source media="(max-width: 600px)" srcset="art/xi-tall-dark.svg"><source media="(prefers-color-scheme: light)" srcset="art/xi-light.svg"><img src="art/xi-dark.svg" width="100%" alt="hi, i’m mohak. My starting eleven, as shirts on a football pitch: The Fine Print, Jewelry Try-On, SmartClassScheduler, Crawl Engine, RotMax, BioSync, VaaniSetu, Strata, Synapse, FairValue, Pinnacle."></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="art/xi-tall-light.svg"><source media="(max-width: 600px)" srcset="art/xi-tall-dark.svg"><source media="(prefers-color-scheme: light)" srcset="art/xi-light.svg"><img src="art/xi-dark.svg" width="100%" alt="hi, i’m mohak. My starting eleven, as shirts on a football pitch: The Fine Print, Jewelry Try-On, SmartClassScheduler, Crawl Engine, Not for Navigation, BioSync, VaaniSetu, Strata, Synapse, FairValue, Pinnacle."></picture>
 
 <picture><source media="(prefers-color-scheme: light)" srcset="art/team-sheet-light.svg"><img src="art/team-sheet-dark.svg" width="100%" alt="team sheet"></picture>
 
@@ -12,7 +12,7 @@
 <tr><td align="center"><b>2</b></td><td><b>Jewelry Try-On</b><br>Puts jewellery or clothes on a photo while keeping the rest of it untouched.<br><a href="https://github.com/17mohak/gemini-jewelry-virtual-tryon">code</a></td></tr>
 <tr><td align="center"><b>3</b></td><td><b>SmartClassScheduler</b><br>Builds a university’s weekly timetable with no clashes, then lets you drag classes and see problems before you cause them.<br><a href="https://smartclassscheduler.web.app">live</a> · <a href="https://github.com/17mohak/SmartClassScheduler">code</a></td></tr>
 <tr><td align="center"><b>4</b></td><td><b>Crawl Engine</b><br>Turns a website into clean Markdown, with every page’s source recorded.<br><a href="https://github.com/17mohak/crawl-engine">code</a></td></tr>
-<tr><td align="center"><b>5</b></td><td><b>RotMax</b><br>Turns study notes into a short, captioned, very silly video.<br><a href="https://github.com/17mohak/RotMax">code</a></td></tr>
+<tr><td align="center"><b>5</b></td><td><b>Not for Navigation</b><br>Close a shipping chokepoint, watch the world’s ships find another way, and see what the detour costs.<br><a href="https://notfornavigation.mohak.codes">live</a> · <a href="https://github.com/17mohak/tensorport">code</a></td></tr>
 </table>
 
 <p><b>midfield</b></p>
@@ -29,7 +29,7 @@
 <tr><td align="center"><b>11</b></td><td><b>Pinnacle</b><br>A road-crack inspection rover built from a robot mop, two iPhones and a laptop. Built with Ali.<br><a href="https://crawl-rover.mohak2k6.workers.dev/">live demo</a></td></tr>
 </table>
 
-<p><sub>on the bench: <a href="https://github.com/17mohak/mumbai-rent-mispricing">RentLens</a>, which Mumbai flats are overpriced, with <a href="https://github.com/jatinli">jatinli</a>.</sub></p>
+<p><sub>on the bench: <a href="https://github.com/17mohak/RotMax">RotMax</a>, which turns study notes into a very silly video, and <a href="https://github.com/17mohak/mumbai-rent-mispricing">RentLens</a>, which Mumbai flats are overpriced, with <a href="https://github.com/jatinli">jatinli</a>.</sub></p>
 
 <picture><source media="(prefers-color-scheme: light)" srcset="art/transfer-light.svg"><img src="art/transfer-dark.svg" width="100%" alt="transfer window"></picture>
 
