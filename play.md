@@ -1,27 +1,27 @@
-# What was Luka Modrić worth in June 2026?
+# What was Harry Kane worth in June 2026?
 
-40, central midfield, AC Milan
+32, centre-forward, Bayern Munich
 
 <details name="price">
-<summary>A: €3.5M</summary>
+<summary>A: €60M</summary>
 
-Good eye. FairValue never trained on him, and said less. The market said €3.5M and FairValue said €3.1M.
+Good eye. FairValue never trained on him, and said less. The market said €60M and FairValue said €20.7M.
 </details>
 
 <details name="price">
-<summary>B: €5M</summary>
+<summary>B: €85M</summary>
 
-Too high. He was worth less than €5M. Have another go.
+Too high. He was worth less than €85M. Have another go.
 </details>
 
 <details name="price">
-<summary>C: €7M</summary>
+<summary>C: €120M</summary>
 
-Too high. He was worth less than €7M. Have another go.
+Too high. He was worth less than €120M. Have another go.
 </details>
 
 <details name="price">
-<summary>D: €10M</summary>
+<summary>D: €170M</summary>
 
-Too high. He was worth less than €10M. Have another go.
+Too high. He was worth less than €170M. Have another go.
 </details>
